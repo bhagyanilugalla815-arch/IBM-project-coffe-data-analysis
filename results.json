@@ -1,0 +1,306 @@
+{
+  "meta": {
+    "date_range_start": "01 Mar 2024",
+    "date_range_end": "23 Mar 2025",
+    "generated_at": "17 Dec 2026 12:09"
+  },
+  "summary": {
+    "total_revenue": 115431.58,
+    "total_orders": 3636,
+    "avg_order_value": 31.75,
+    "unique_customers": 1316
+  },
+  "coffee_orders": [
+    {
+      "coffee": "Americano with Milk",
+      "orders": 824
+    },
+    {
+      "coffee": "Latte",
+      "orders": 782
+    },
+    {
+      "coffee": "Americano",
+      "orders": 578
+    },
+    {
+      "coffee": "Cappuccino",
+      "orders": 501
+    },
+    {
+      "coffee": "Cortado",
+      "orders": 292
+    },
+    {
+      "coffee": "Hot Chocolate",
+      "orders": 282
+    },
+    {
+      "coffee": "Cocoa",
+      "orders": 243
+    },
+    {
+      "coffee": "Espresso",
+      "orders": 134
+    }
+  ],
+  "coffee_revenue": [
+    {
+      "coffee": "Latte",
+      "revenue": 27866.3
+    },
+    {
+      "coffee": "Americano with Milk",
+      "revenue": 25269.12
+    },
+    {
+      "coffee": "Cappuccino",
+      "revenue": 18034.14
+    },
+    {
+      "coffee": "Americano",
+      "revenue": 15062.26
+    },
+    {
+      "coffee": "Hot Chocolate",
+      "revenue": 10172.46
+    },
+    {
+      "coffee": "Cocoa",
+      "revenue": 8678.16
+    },
+    {
+      "coffee": "Cortado",
+      "revenue": 7534.86
+    },
+    {
+      "coffee": "Espresso",
+      "revenue": 2814.28
+    }
+  ],
+  "monthly_trend": [
+    {
+      "month_name": "Mar 2024",
+      "revenue": 7050.2
+    },
+    {
+      "month_name": "Apr 2024",
+      "revenue": 6720.56
+    },
+    {
+      "month_name": "May 2024",
+      "revenue": 9063.42
+    },
+    {
+      "month_name": "Jun 2024",
+      "revenue": 7758.76
+    },
+    {
+      "month_name": "Jul 2024",
+      "revenue": 6915.94
+    },
+    {
+      "month_name": "Aug 2024",
+      "revenue": 7613.84
+    },
+    {
+      "month_name": "Sep 2024",
+      "revenue": 9988.64
+    },
+    {
+      "month_name": "Oct 2024",
+      "revenue": 13891.16
+    },
+    {
+      "month_name": "Nov 2024",
+      "revenue": 8590.54
+    },
+    {
+      "month_name": "Dec 2024",
+      "revenue": 8237.74
+    },
+    {
+      "month_name": "Jan 2025",
+      "revenue": 6398.86
+    },
+    {
+      "month_name": "Feb 2025",
+      "revenue": 13215.48
+    },
+    {
+      "month_name": "Mar 2025",
+      "revenue": 9986.44
+    }
+  ],
+  "payment": [
+    {
+      "method": "card",
+      "count": 3547,
+      "revenue": 112245.58
+    },
+    {
+      "method": "cash",
+      "count": 89,
+      "revenue": 3186.0
+    }
+  ],
+  "hourly": [
+    {
+      "hour_label": "06:00",
+      "orders": 5
+    },
+    {
+      "hour_label": "07:00",
+      "orders": 91
+    },
+    {
+      "hour_label": "08:00",
+      "orders": 235
+    },
+    {
+      "hour_label": "09:00",
+      "orders": 247
+    },
+    {
+      "hour_label": "10:00",
+      "orders": 349
+    },
+    {
+      "hour_label": "11:00",
+      "orders": 294
+    },
+    {
+      "hour_label": "12:00",
+      "orders": 249
+    },
+    {
+      "hour_label": "13:00",
+      "orders": 227
+    },
+    {
+      "hour_label": "14:00",
+      "orders": 228
+    },
+    {
+      "hour_label": "15:00",
+      "orders": 245
+    },
+    {
+      "hour_label": "16:00",
+      "orders": 283
+    },
+    {
+      "hour_label": "17:00",
+      "orders": 244
+    },
+    {
+      "hour_label": "18:00",
+      "orders": 220
+    },
+    {
+      "hour_label": "19:00",
+      "orders": 235
+    },
+    {
+      "hour_label": "20:00",
+      "orders": 171
+    },
+    {
+      "hour_label": "21:00",
+      "orders": 197
+    },
+    {
+      "hour_label": "22:00",
+      "orders": 116
+    }
+  ],
+  "daily": [
+    {
+      "day": "Monday",
+      "orders": 561,
+      "revenue": 17925.1
+    },
+    {
+      "day": "Tuesday",
+      "orders": 585,
+      "revenue": 18637.38
+    },
+    {
+      "day": "Wednesday",
+      "orders": 510,
+      "revenue": 16093.46
+    },
+    {
+      "day": "Thursday",
+      "orders": 520,
+      "revenue": 16477.4
+    },
+    {
+      "day": "Friday",
+      "orders": 544,
+      "revenue": 17257.66
+    },
+    {
+      "day": "Saturday",
+      "orders": 482,
+      "revenue": 15182.52
+    },
+    {
+      "day": "Sunday",
+      "orders": 434,
+      "revenue": 13858.06
+    }
+  ],
+  "top_customers": [
+    {
+      "card_id": "ANON-0000-0000-0012",
+      "visits": 129,
+      "total_spent": 3785.92
+    },
+    {
+      "card_id": "ANON-0000-0000-0141",
+      "visits": 108,
+      "total_spent": 2749.78
+    },
+    {
+      "card_id": "ANON-0000-0000-1163",
+      "visits": 77,
+      "total_spent": 2278.22
+    },
+    {
+      "card_id": "ANON-0000-0000-0276",
+      "visits": 69,
+      "total_spent": 2119.54
+    },
+    {
+      "card_id": "ANON-0000-0000-0009",
+      "visits": 67,
+      "total_spent": 2343.98
+    },
+    {
+      "card_id": "ANON-0000-0000-0507",
+      "visits": 51,
+      "total_spent": 1797.3
+    },
+    {
+      "card_id": "ANON-0000-0000-0040",
+      "visits": 50,
+      "total_spent": 1519.48
+    },
+    {
+      "card_id": "ANON-0000-0000-0097",
+      "visits": 47,
+      "total_spent": 1477.86
+    },
+    {
+      "card_id": "ANON-0000-0000-1110",
+      "visits": 33,
+      "total_spent": 886.08
+    },
+    {
+      "card_id": "ANON-0000-0000-1170",
+      "visits": 32,
+      "total_spent": 850.32
+    }
+  ]
+}
